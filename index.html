@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ConnectHub - Social Media</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>ConnectHub 🌐</h1>
+<p>Share your moments!</p>
+</header>
+
+<div class="container">
+<div class="profile-card">
+<img src="https://via.placeholder.com/80" alt="Profile">
+<h3>@rakshayaa</h3>
+<p>Full Stack Developer | Chennai</p>
+<p><b>120</b> Followers | <b>85</b> Following</p>
+<button onclick="followUser(this)">Follow</button>
+</div>
+
+<div class="create-post">
+<input type="text" id="postInput" placeholder="What's on your mind?">
+<button onclick="addPost()">Post</button>
+</div>
+
+<div id="posts">
+<div class="post">
+<h4>@rakshayaa</h4>
+<p>My first project Task 1 completed! 🔥 #CodeAlpha</p>
+<img src="https://via.placeholder.com/400x200" alt="Post">
+<div class="actions">
+<button onclick="likePost(this)">❤️ Like (<span>0</span>)</button>
+<button onclick="showComments(this)">💬 Comment</button>
+</div>
+<div class="comments"></div>
+<input type="text" class="comment-input" placeholder="Write a comment..." onkeypress="addComment(event, this)">
+</div>
+
+<div class="post">
+<h4>@codealpha</h4>
+<p>Welcome to ConnectHub! Start sharing now 🚀</p>
+<div class="actions">
+<button onclick="likePost(this)">❤️ Like (<span>0</span>)</button>
+<button onclick="showComments(this)">💬 Comment</button>
+</div>
+<div class="comments"></div>
+<input type="text" class="comment-input" placeholder="Write a comment..." onkeypress="addComment(event, this)">
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
